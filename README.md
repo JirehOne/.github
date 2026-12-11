@@ -2,6 +2,14 @@
 
 This repository is the central `.github` repository for the `JirehOne` GitHub account.
 
+## Personal Coding Policy
+
+[AGENTS.md](AGENTS.md) is the central, version-controlled copy of the personal coding defaults adopted on December 10, 2026. It adapts Matt Pocock's approach: clarify outcomes, build small complete slices, test observable behavior, review changes, and improve the setup from actual mistakes.
+
+For Codex, keep the personal copy at `~/.codex/AGENTS.md` in sync with this file. Project-specific instructions still apply. This repository's `AGENTS.md` is not automatically inherited by other repositories merely because it lives in the account's `.github` repository.
+
+PAVR is on hold; publishing this policy does not resume its queue or change any service.
+
 ## Copilot Assets
 
 - Audit skill: `.github/skills/audit/SKILL.md`
